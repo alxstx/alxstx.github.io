@@ -10,8 +10,9 @@ Site text lives in the files listed below.
 | What                   | File                       |
 | ---------------------- | -------------------------- |
 | Name, description, SEO | `_config.yml`              |
-| Intro (home page)      | `_pages/about.md`          |
-| Experience, education  | `_data/experience.yml`     |
+| Home page              | `_pages/about.md`          |
+| Thoughts               | `_pages/thoughts.md`       |
+| Questions              | `_pages/questions.md`      |
 | Interests              | `_pages/interests.md`      |
 | Publications           | `_bibliography/papers.bib` |
 | Social links           | `_data/socials.yml`        |

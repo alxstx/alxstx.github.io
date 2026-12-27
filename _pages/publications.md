@@ -3,7 +3,7 @@ layout: page
 permalink: /publications/
 title: publications
 description: Papers and preprints from my research.
-nav: true
+nav: false # reached from "selected publications" on the home page
 nav_order: 4
 ---
 

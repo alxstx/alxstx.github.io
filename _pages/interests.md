@@ -2,7 +2,6 @@
 layout: page
 title: interests
 permalink: /interests/
-description: The research questions and systems I work on.
 nav: true
 nav_order: 3
 ---
@@ -13,7 +12,7 @@ I focus on making AI systems more secure so we can give them greater autonomy wh
 
 ### ML systems and algorithms
 
-I research algorithms for LLM inference optimization at HPE Labs. I have also worked on solvers for combinatorial optimization, adapting their algorithms to the hardware they run on.
+I researched algorithms for LLM inference optimization at HPE Labs. I have also worked on solvers for combinatorial optimization, adapting their algorithms to the hardware they run on.
 
 ### high-performance and GPU computing
 
