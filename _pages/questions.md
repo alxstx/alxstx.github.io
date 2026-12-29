@@ -20,4 +20,8 @@ AI agents are taking over more of AI research. How does this change the attack s
 
 Can access to a model's weights help to reliably detect and mitigate malicious changes, without degrading benign capabilities?
 
+### Can one compromised AI agent manipulate its peers? {#agent-manipulation}
+
+How can we measure, detect, and limit that influence without disrupting normal collaboration?
+
 <p class="text-muted"><small>Last updated: December 2026</small></p>
