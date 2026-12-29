@@ -34,4 +34,4 @@ Our world will be very soon full of autonomous AI systems. My goal is to ensure 
 - [Can external adversaries influence how AI systems are trained?](/questions/#ai-research-automation)
 - [Efficient enforcement of implicit access policies](/questions/#implicit-access-policies)
 - [White-box auditing of compromised AI agents](/questions/#white-box-auditing)
-- [Can one compromised AI agent manipulate its peers?](/questions/#agent-manipulation)
+- [Can a single compromised agent manipulate an agent ensemble?](/questions/#agent-manipulation)
